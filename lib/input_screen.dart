@@ -277,7 +277,7 @@ class ResultScreen extends StatelessWidget {
                 child: const Text('Re-Calculate', style: TextStyle(fontSize: 18, color: Colors.white)),
               ),
             ),
-          ],
+          ]///o
         ),
       ),
     );

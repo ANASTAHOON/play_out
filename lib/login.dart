@@ -17,7 +17,7 @@ class LoginPage extends StatelessWidget {
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
           ),
-        ),
+        ),//O
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
